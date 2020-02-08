@@ -1,7 +1,7 @@
 Breadth-First-Search(너비우선탐색)
  현재위치에서 이동할 수 있는 지점들을 전부 큐에 넣고 
-
-`public static void BFS() {
+``
+ public static void BFS() {
 		int jump = 0;
 		while (!que.isEmpty()) {
 			int k = que.size() / 2;
@@ -28,4 +28,4 @@ Breadth-First-Search(너비우선탐색)
 			}
 			jump++;
 		}
-	}`
+	}
