@@ -1,6 +1,6 @@
 ![예외케이스](https://i.imgur.com/3uiSSYk.png).
 
-Input<br>
+* ## INPUT<br>
 * 3<br>
 * 5<br>
 * **.*.<br>
@@ -26,7 +26,7 @@ Input<br>
 * .....**<br>
 
 
-*  output
+* ##  OUTPUT
 * #1 6
 * #2 6
 * #3 3
